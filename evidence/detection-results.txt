@@ -1,0 +1,15 @@
+ORIGINAL RULE
+apple: TN
+select: FP
+select a juice from our menu: TN
+SELECT name FROM catalog: FN
+Results: {'TP': 0, 'TN': 2, 'FP': 1, 'FN': 1}
+Accuracy: 50.0%
+
+REFINED RULE
+apple: TN
+select: TN
+select a juice from our menu: FP
+SELECT name FROM catalog: TP
+Results: {'TP': 1, 'TN': 2, 'FP': 1, 'FN': 0}
+Accuracy: 75.0%

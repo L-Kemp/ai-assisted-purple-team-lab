@@ -1,0 +1,23 @@
+services:
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    restart: "no"
+    networks:
+      - range
+
+  gateway:
+    image: nginx:stable-alpine
+    restart: "no"
+    depends_on:
+      - juice-shop
+    ports:
+      - "${LAB_TARGET_IP:?Set isolated lab IPv4}:8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./logs:/var/log/purple-lab
+    networks:
+      - range
+
+networks:
+  range:
+    driver: bridge

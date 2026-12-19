@@ -1,0 +1,8 @@
+{"time": "2026-12-19T00:56:14+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "status": 200, "duration": 0.01}
+{"time": "2026-12-19T00:58:57+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "status": 200, "duration": 0.007}
+{"time": "2026-12-19T01:22:05+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "search_q": "", "status": 200, "response_bytes": 5068, "duration": 0.007}
+{"time": "2026-12-19T01:22:38+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "search_q": "apple", "status": 200, "response_bytes": 490, "duration": 0.006}
+{"time": "2026-12-19T01:24:00+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "search_q": "apple", "status": 200, "response_bytes": 507, "duration": 0.009}
+{"time": "2026-12-19T01:24:09+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "search_q": "apple", "status": 200, "response_bytes": 1617, "duration": 0.007}
+{"time": "2026-12-19T01:32:34+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "search_q": "apple", "status": 200, "response_bytes": 1617, "duration": 0.007}
+{"time": "2026-12-19T01:32:41+00:00", "src": "LAB-CLIENT", "method": "GET", "path": "/rest/products/search", "search_q": "select", "status": 200, "response_bytes": 533, "duration": 0.006}
